@@ -1,0 +1,80 @@
+[
+  {
+    id: 'aria-prohibited-attr',
+    impact: 'serious',
+    tags: [
+      'cat.aria',
+      'wcag2a',
+      'wcag412',
+      'EN-301-549',
+      'EN-9.4.1.2',
+      'RGAAv4',
+      'RGAA-7.1.1'
+    ],
+    description: "Ensure ARIA attributes are not prohibited for an element's role",
+    help: 'Elements must only use permitted ARIA attributes',
+    helpUrl: 'https://dequeuniversity.com/rules/axe/4.11/aria-prohibited-attr?application=playwright',
+    nodes: [ [Object] ]
+  },
+  {
+    id: 'button-name',
+    impact: 'critical',
+    tags: [
+      'cat.name-role-value',
+      'wcag2a',
+      'wcag412',
+      'section508',
+      'section508.22.a',
+      'TTv5',
+      'TT6.a',
+      'EN-301-549',
+      'EN-9.4.1.2',
+      'ACT',
+      'RGAAv4',
+      'RGAA-11.9.1'
+    ],
+    description: 'Ensure buttons have discernible text',
+    help: 'Buttons must have discernible text',
+    helpUrl: 'https://dequeuniversity.com/rules/axe/4.11/button-name?application=playwright',
+    nodes: [ [Object] ]
+  },
+  {
+    id: 'frame-title',
+    impact: 'serious',
+    tags: [
+      'cat.text-alternatives',
+      'wcag2a',
+      'wcag412',
+      'section508',
+      'section508.22.i',
+      'TTv5',
+      'TT12.d',
+      'EN-301-549',
+      'EN-9.4.1.2',
+      'RGAAv4',
+      'RGAA-2.1.1'
+    ],
+    description: 'Ensure <iframe> and <frame> elements have an accessible name',
+    help: 'Frames must have an accessible name',
+    helpUrl: 'https://dequeuniversity.com/rules/axe/4.11/frame-title?application=playwright',
+    nodes: [ [Object] ]
+  },
+  {
+    id: 'heading-order',
+    impact: 'moderate',
+    tags: [ 'cat.semantics', 'best-practice' ],
+    description: 'Ensure the order of headings is semantically correct',
+    help: 'Heading levels should only increase by one',
+    helpUrl: 'https://dequeuniversity.com/rules/axe/4.11/heading-order?application=playwright',
+    nodes: [ [Object], [Object] ]
+  },
+  {
+    id: 'landmark-unique',
+    impact: 'moderate',
+    tags: [ 'cat.semantics', 'best-practice' ],
+    description: 'Ensure landmarks are unique',
+    help: 'Landmarks should have a unique role or role/label/title (i.e. accessible name) combination',
+    helpUrl: 'https://dequeuniversity.com/rules/axe/4.11/landmark-unique?application=playwright',
+    nodes: [ [Object] ]
+  }
+]

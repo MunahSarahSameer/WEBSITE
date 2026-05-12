@@ -1,0 +1,4 @@
+CLEAN ERRORS: [
+  '[JavaScript Error: "Invalid X-Frame-Options header was found when loading “https://www.doctify.com/wv2/average-carousel-rating-widget?containerId=0214o6ma&dotsArrowsColor=4C5870&language=en&profileType=specialist&slugs=mr-manohar-jesuraj&tenantId=athena-uk&theme=darkNavy&widgetName=average-carousel-rating-widget”: “invalid” is not a valid directive." {file: "https://www.doctify.com/wv2/average-carousel-rating-widget?containerId=0214o6ma&dotsArrowsColor=4C5870&language=en&profileType=specialist&slugs=mr-manohar-jesuraj&tenantId=athena-uk&theme=darkNavy&widgetName=average-carousel-rating-widget" line: 0}]',
+  '[JavaScript Error: "Cookie “__Secure-YEC” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”." {file: "https://www.youtube.com/embed/0QjIM9eYp6k?rel=0&modestbranding=1" line: 0}]'
+]

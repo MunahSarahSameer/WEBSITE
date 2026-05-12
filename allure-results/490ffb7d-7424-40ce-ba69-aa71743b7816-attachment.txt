@@ -1,0 +1,329 @@
+{ text: 'Skip to content', href: '#main' }
+{ text: '📞 01642 699 066', href: 'tel:+441642699066' }
+{
+  text: '✉️ communications@bestlifeclinic.org',
+  href: 'mailto:communications@bestlifeclinic.org'
+}
+{
+  text: 'Facebook Facebook',
+  href: 'https://www.facebook.com/Teesurologyservice'
+}
+{ text: 'X Twitter', href: 'https://x.com/Teesurology' }
+{
+  text: 'Tees UrologySpecialist Urology Service in Teesside',
+  href: 'https://teesurology.org/'
+}
+{ text: 'Home', href: 'https://teesurology.org/' }
+{
+  text: 'ConditionsExpand ',
+  href: 'https://teesurology.org/conditions/'
+}
+{ text: 'Bladder ConditionsExpand ', href: null }
+{
+  text: 'Painful Bladder',
+  href: 'https://teesurology.org/conditions/painful-bladder-intestitial-chronic-cystitis/'
+}
+{
+  text: 'Retention of Urine',
+  href: 'https://teesurology.org/conditions/acute-retention/'
+}
+{
+  text: 'Functional Urology & Urodynamic Testing',
+  href: 'https://teesurology.org/conditions/functional-urology/'
+}
+{
+  text: 'Catheter Related Problems',
+  href: 'https://teesurology.org/conditions/catheters-related-problems/'
+}
+{
+  text: 'Blood in the Urine (Haematuria)',
+  href: 'https://teesurology.org/conditions/blood-in-the-urine-haematuria/'
+}
+{ text: 'Prostate ConditionsExpand ', href: null }
+{
+  text: 'Prostate  & Bladder  Problems — BPH & Prostatitis',
+  href: 'https://teesurology.org/conditions/prostate-bladder/'
+}
+{
+  text: 'Vasectomy Reversal & Male Genital problemsExpand ',
+  href: null
+}
+{
+  text: 'Male Fertility Problems — Vasectomy Reversal',
+  href: 'https://teesurology.org/conditions/male-fertility/'
+}
+{
+  text: 'Scrotal (Testis) Pain',
+  href: 'https://teesurology.org/conditions/scrotal-testis-pain/'
+}
+{
+  text: 'Scrotal Conditions-andrological-conditions',
+  href: 'https://teesurology.org/conditions/scrotal-andrology/'
+}
+{
+  text: 'Problems with Foreskin',
+  href: 'https://teesurology.org/conditions/problems-with-foreskin/'
+}
+{ text: 'Female UrologyExpand ', href: null }
+{
+  text: 'Female Bladder Control Problems',
+  href: 'https://teesurology.org/conditions/female-urology/'
+}
+{
+  text: 'Urinary Infection- Cystitis, Pyelonephritis',
+  href: 'https://teesurology.org/conditions/cystitis-urinary-infection/'
+}
+{ text: 'Urological CancersExpand ', href: null }
+{
+  text: 'Concerned about Prostate,Bladder and Testicular Cancers',
+  href: 'https://teesurology.org/conditions/urological-prostate-bladder-cancer-symptoms-referral/'
+}
+{
+  text: 'Blood in the Urine (Haematuria)',
+  href: 'https://teesurology.org/conditions/blood-in-the-urine-haematuria/'
+}
+{ text: 'Urinary Infections & StonesExpand ', href: null }
+{
+  text: 'Stones in the Urinary System (Kidneys)',
+  href: 'https://teesurology.org/conditions/stones-in-the-urinary-system-kidneys/'
+}
+{
+  text: 'Urinary Infection- Cystitis, Pyelonephritis',
+  href: 'https://teesurology.org/conditions/cystitis-urinary-infection/'
+}
+{
+  text: 'TreatmentsExpand ',
+  href: 'https://teesurology.org/treatments/'
+}
+{ text: 'Prostate TreatmentsExpand ', href: null }
+{
+  text: 'Aquablation',
+  href: 'https://teesurology.org/treatments/aquablation/'
+}
+{
+  text: 'Prostate Enlargement',
+  href: 'https://teesurology.org/treatments/rezum-urolift-self-catheterisation/'
+}
+{ text: 'Bladder Treatments & DiagnosticsExpand ', href: null }
+{
+  text: 'Flexible Cystoscopy — Bladder Examination',
+  href: 'https://teesurology.org/treatments/flexible-cystoscopy/'
+}
+{
+  text: 'Urodynamic Assessment — Bladder Function Testing',
+  href: 'https://teesurology.org/treatments/urodynamics/'
+}
+{ text: 'Vasectomy & Fertility TreatmentsExpand ', href: null }
+{
+  text: 'Microsurgical Vasectomy Reversal',
+  href: 'https://teesurology.org/treatments/vasectomy-reversal/'
+}
+{
+  text: 'Vasectomy',
+  href: 'https://teesurology.org/treatments/vasectomy-snip-male-sterilisation/'
+}
+{
+  text: 'Varicocele Treatment',
+  href: 'https://teesurology.org/treatments/varicocele-treatment/'
+}
+{ text: 'Penile & Scrotal Treatments (Andrology)Expand ', href: null }
+{
+  text: 'Scrotal Cysts, Hydrocele and Foreskin Operations',
+  href: 'https://teesurology.org/treatments/scrotal-foreskin-surgery/'
+}
+{ text: 'Female Urology TreatmentsExpand ', href: null }
+{
+  text: 'Female Incontinence',
+  href: 'https://teesurology.org/treatments/incontinence-oab-treatments-operations/'
+}
+{ text: 'Men’s Health & Erectile FunctionExpand ', href: null }
+{
+  text: 'Erectile Dysfunction Assessment & Treatment',
+  href: 'https://teesurology.org/treatments/erectile-dysfunction/'
+}
+{ text: 'Contact', href: 'https://teesurology.org/contact-us/' }
+{ text: 'FAQ', href: 'https://teesurology.org/faq/' }
+{ text: 'About Us', href: 'https://teesurology.org/about-us/' }
+{
+  text: 'Fees',
+  href: 'https://teesurology.org/urology-teesside-fees/'
+}
+{ text: 'News', href: 'https://teesurology.org/news/' }
+{ text: 'Book Now', href: '/contact-us/#booking' }
+{
+  text: 'Tees UrologySpecialist Urology Service in Teesside',
+  href: 'https://teesurology.org/'
+}
+{
+  text: 'Book a Private Consultation',
+  href: '/contact-urology-teesside/#booking'
+}
+{
+  text: ' Learn About Vasectomy Reversal  ',
+  href: '/treatments/vasectomy-reversal/'
+}
+{ text: ' Book a Consultation ', href: '/contact-us/#booking' }
+{ text: 'Vasectomy Reversal', href: '/treatments/vasectomy-reversal/' }
+{
+  text: 'Redo Vasectomy',
+  href: '/treatments/vasectomy-snip-male-sterilisation/'
+}
+{ text: 'Learn More', href: '/conditions/male-fertility/' }
+{ text: 'Aquablation', href: '/treatments/aquablation/' }
+{
+  text: 'Robotic Prostate Treatment',
+  href: '/treatments/aquablation/'
+}
+{ text: 'Learn More', href: '/conditions/prostate-bladder/' }
+{
+  text: 'Scrotal Surgery',
+  href: '/treatments/scrotal-foreskin-surgery/'
+}
+{
+  text: 'Erectile Dysfunction ',
+  href: '/treatments/erectile-dysfunction/'
+}
+{ text: 'Peyronie’s Disease', href: '/conditions/scrotal-andrology/' }
+{ text: 'Learn More', href: '/conditions/scrotal-andrology/' }
+{ text: 'Urodynamics', href: '/treatments/urodynamics/' }
+{ text: 'Learn More', href: '/conditions/female-urology/' }
+{ text: 'View All Conditions', href: '/conditions/' }
+{ text: 'View All Treatments', href: '/Treatments/' }
+{ text: ' Learn About Aquablation    ', href: '/aquablation/' }
+{
+  text: '\n            \n        ',
+  href: 'https://www.cqc.org.uk?referer=widget3'
+}
+{
+  text: 'See the report',
+  href: 'https://www.cqc.org.uk/location/1-2711285000?referer=widget3'
+}
+{ text: 'Book Your Consultation', href: '/contact-us/#booking' }
+{ text: 'Scroll to top ', href: '#wrapper' }
+{ text: 'Home', href: 'https://teesurology.org/' }
+{ text: 'Conditions', href: 'https://teesurology.org/conditions/' }
+{ text: 'Bladder Conditions', href: null }
+{
+  text: 'Painful Bladder',
+  href: 'https://teesurology.org/conditions/painful-bladder-intestitial-chronic-cystitis/'
+}
+{
+  text: 'Retention of Urine',
+  href: 'https://teesurology.org/conditions/acute-retention/'
+}
+{
+  text: 'Functional Urology & Urodynamic Testing',
+  href: 'https://teesurology.org/conditions/functional-urology/'
+}
+{
+  text: 'Catheter Related Problems',
+  href: 'https://teesurology.org/conditions/catheters-related-problems/'
+}
+{
+  text: 'Blood in the Urine (Haematuria)',
+  href: 'https://teesurology.org/conditions/blood-in-the-urine-haematuria/'
+}
+{ text: 'Prostate Conditions', href: null }
+{
+  text: 'Prostate  & Bladder  Problems — BPH & Prostatitis',
+  href: 'https://teesurology.org/conditions/prostate-bladder/'
+}
+{ text: 'Vasectomy Reversal & Male Genital problems', href: null }
+{
+  text: 'Male Fertility Problems — Vasectomy Reversal',
+  href: 'https://teesurology.org/conditions/male-fertility/'
+}
+{
+  text: 'Scrotal (Testis) Pain',
+  href: 'https://teesurology.org/conditions/scrotal-testis-pain/'
+}
+{
+  text: 'Scrotal Conditions-andrological-conditions',
+  href: 'https://teesurology.org/conditions/scrotal-andrology/'
+}
+{
+  text: 'Problems with Foreskin',
+  href: 'https://teesurology.org/conditions/problems-with-foreskin/'
+}
+{ text: 'Female Urology', href: null }
+{
+  text: 'Female Bladder Control Problems',
+  href: 'https://teesurology.org/conditions/female-urology/'
+}
+{
+  text: 'Urinary Infection- Cystitis, Pyelonephritis',
+  href: 'https://teesurology.org/conditions/cystitis-urinary-infection/'
+}
+{ text: 'Urological Cancers', href: null }
+{
+  text: 'Concerned about Prostate,Bladder and Testicular Cancers',
+  href: 'https://teesurology.org/conditions/urological-prostate-bladder-cancer-symptoms-referral/'
+}
+{
+  text: 'Blood in the Urine (Haematuria)',
+  href: 'https://teesurology.org/conditions/blood-in-the-urine-haematuria/'
+}
+{ text: 'Urinary Infections & Stones', href: null }
+{
+  text: 'Stones in the Urinary System (Kidneys)',
+  href: 'https://teesurology.org/conditions/stones-in-the-urinary-system-kidneys/'
+}
+{
+  text: 'Urinary Infection- Cystitis, Pyelonephritis',
+  href: 'https://teesurology.org/conditions/cystitis-urinary-infection/'
+}
+{ text: 'Treatments', href: 'https://teesurology.org/treatments/' }
+{ text: 'Prostate Treatments', href: null }
+{
+  text: 'Aquablation',
+  href: 'https://teesurology.org/treatments/aquablation/'
+}
+{
+  text: 'Prostate Enlargement',
+  href: 'https://teesurology.org/treatments/rezum-urolift-self-catheterisation/'
+}
+{ text: 'Bladder Treatments & Diagnostics', href: null }
+{
+  text: 'Flexible Cystoscopy — Bladder Examination',
+  href: 'https://teesurology.org/treatments/flexible-cystoscopy/'
+}
+{
+  text: 'Urodynamic Assessment — Bladder Function Testing',
+  href: 'https://teesurology.org/treatments/urodynamics/'
+}
+{ text: 'Vasectomy & Fertility Treatments', href: null }
+{
+  text: 'Microsurgical Vasectomy Reversal',
+  href: 'https://teesurology.org/treatments/vasectomy-reversal/'
+}
+{
+  text: 'Vasectomy',
+  href: 'https://teesurology.org/treatments/vasectomy-snip-male-sterilisation/'
+}
+{
+  text: 'Varicocele Treatment',
+  href: 'https://teesurology.org/treatments/varicocele-treatment/'
+}
+{ text: 'Penile & Scrotal Treatments (Andrology)', href: null }
+{
+  text: 'Scrotal Cysts, Hydrocele and Foreskin Operations',
+  href: 'https://teesurology.org/treatments/scrotal-foreskin-surgery/'
+}
+{ text: 'Female Urology Treatments', href: null }
+{
+  text: 'Female Incontinence',
+  href: 'https://teesurology.org/treatments/incontinence-oab-treatments-operations/'
+}
+{ text: 'Men’s Health & Erectile Function', href: null }
+{
+  text: 'Erectile Dysfunction Assessment & Treatment',
+  href: 'https://teesurology.org/treatments/erectile-dysfunction/'
+}
+{ text: 'Contact', href: 'https://teesurology.org/contact-us/' }
+{ text: 'FAQ', href: 'https://teesurology.org/faq/' }
+{ text: 'About Us', href: 'https://teesurology.org/about-us/' }
+{
+  text: 'Fees',
+  href: 'https://teesurology.org/urology-teesside-fees/'
+}
+{ text: 'News', href: 'https://teesurology.org/news/' }

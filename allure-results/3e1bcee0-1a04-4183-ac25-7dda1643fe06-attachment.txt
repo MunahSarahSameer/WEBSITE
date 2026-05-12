@@ -1,0 +1,3 @@
+CLEAN ERRORS: [
+  "Invalid 'X-Frame-Options' header encountered when loading 'https://www.doctify.com/': 'ANY' is not a recognized directive. The header will be ignored."
+]

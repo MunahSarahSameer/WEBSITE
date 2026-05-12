@@ -1,0 +1,1 @@
+C:\Users\MUNAH\OneDrive\Desktop\playwright-demo\tests\visual\homepage.visual.spec.js-snapshots\homepage-visual-win32.png is re-generated, writing actual.
