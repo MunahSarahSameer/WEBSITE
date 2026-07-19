@@ -6,3 +6,13 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+# Reports
+/reports/
+/qa-dashboard/results.json
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
