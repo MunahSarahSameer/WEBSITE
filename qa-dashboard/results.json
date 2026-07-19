@@ -60,7 +60,7 @@
     "tags": [],
     "updateSnapshots": "missing",
     "updateSourceMethod": "patch",
-    "version": "1.59.1",
+    "version": "1.60.0",
     "workers": 6,
     "webServer": null
   },
@@ -87,12 +87,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 9933,
+                  "duration": 11156,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:36.199Z",
+                  "startTime": "2026-07-19T20:01:53.782Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -129,12 +129,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 2156,
+                  "duration": 2806,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:36.213Z",
+                  "startTime": "2026-07-19T20:01:53.758Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -171,12 +171,12 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 9276,
+                  "duration": 8786,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:36.208Z",
+                  "startTime": "2026-07-19T20:01:53.723Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -213,12 +213,12 @@
                   "workerIndex": 3,
                   "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 9561,
+                  "duration": 9327,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:36.239Z",
+                  "startTime": "2026-07-19T20:01:53.719Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -255,7 +255,7 @@
                   "workerIndex": 4,
                   "parallelIndex": 4,
                   "status": "passed",
-                  "duration": 45887,
+                  "duration": 41820,
                   "errors": [],
                   "stdout": [
                     {
@@ -264,7 +264,7 @@
                   ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:36.260Z",
+                  "startTime": "2026-07-19T20:01:53.795Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -301,12 +301,12 @@
                   "workerIndex": 5,
                   "parallelIndex": 5,
                   "status": "passed",
-                  "duration": 1564,
+                  "duration": 2697,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:36.267Z",
+                  "startTime": "2026-07-19T20:01:53.784Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -343,12 +343,12 @@
                   "workerIndex": 5,
                   "parallelIndex": 5,
                   "status": "passed",
-                  "duration": 1279,
+                  "duration": 1482,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:37.854Z",
+                  "startTime": "2026-07-19T20:01:56.540Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -385,12 +385,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 1897,
+                  "duration": 1662,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:38.397Z",
+                  "startTime": "2026-07-19T20:01:56.624Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -427,7 +427,7 @@
                   "workerIndex": 5,
                   "parallelIndex": 5,
                   "status": "passed",
-                  "duration": 6381,
+                  "duration": 6824,
                   "errors": [],
                   "stdout": [
                     {
@@ -436,7 +436,7 @@
                   ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:39.145Z",
+                  "startTime": "2026-07-19T20:01:58.034Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -473,12 +473,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 7875,
+                  "duration": 7887,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:40.306Z",
+                  "startTime": "2026-07-19T20:01:58.304Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -512,15 +512,15 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
-                  "parallelIndex": 5,
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 5544,
+                  "duration": 5397,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:45.662Z",
+                  "startTime": "2026-07-19T20:02:02.892Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -554,15 +554,15 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 2,
-                  "parallelIndex": 2,
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 4586,
+                  "duration": 6353,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:45.685Z",
+                  "startTime": "2026-07-19T20:02:03.311Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -596,15 +596,15 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 3,
-                  "parallelIndex": 3,
+                  "workerIndex": 5,
+                  "parallelIndex": 5,
                   "status": "passed",
-                  "duration": 7867,
+                  "duration": 8543,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:46.009Z",
+                  "startTime": "2026-07-19T20:02:05.014Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -624,40 +624,100 @@
       "file": "e2e/specs/contact-us.spec.js",
       "column": 0,
       "line": 0,
-      "specs": [
+      "specs": [],
+      "suites": [
         {
-          "title": "CONTACT US - form works",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 60000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "",
-              "projectName": "",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 4683,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-05-12T12:06:46.323Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "408170d99d583bdcb307-a82264f6d65fdfb1cc72",
+          "title": "Contact Us",
           "file": "e2e/specs/contact-us.spec.js",
           "line": 3,
-          "column": 5
+          "column": 6,
+          "specs": [
+            {
+              "title": "Contact page opens",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7864,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-19T20:02:05.146Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "408170d99d583bdcb307-6dbb4035ccc962c9138b",
+              "file": "e2e/specs/contact-us.spec.js",
+              "line": 5,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "e2e\\specs\\homepage.spec.js",
+      "file": "e2e/specs/homepage.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Homepage",
+          "file": "e2e/specs/homepage.spec.js",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Homepage loads successfully",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 5125,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-19T20:02:06.296Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "661cb6bd91ed4891bd86-f11fa7bbfae6a64ebdb9",
+              "file": "e2e/specs/homepage.spec.js",
+              "line": 5,
+              "column": 7
+            }
+          ]
         }
       ]
     },
@@ -680,10 +740,10 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 1,
-                  "parallelIndex": 1,
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 32545,
+                  "duration": 33296,
                   "errors": [],
                   "stdout": [
                     {
@@ -743,7 +803,7 @@
                   ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:48.291Z",
+                  "startTime": "2026-07-19T20:02:08.317Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -777,10 +837,10 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 2,
-                  "parallelIndex": 2,
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 39140,
+                  "duration": 42431,
                   "errors": [],
                   "stdout": [
                     {
@@ -789,7 +849,7 @@
                   ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:50.326Z",
+                  "startTime": "2026-07-19T20:02:09.775Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -823,15 +883,15 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 4961,
+                  "duration": 6542,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:51.051Z",
+                  "startTime": "2026-07-19T20:02:11.438Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -851,40 +911,83 @@
       "file": "e2e/specs/navigation.spec.js",
       "column": 0,
       "line": 0,
-      "specs": [
+      "specs": [],
+      "suites": [
         {
-          "title": "NAVIGATION - Contact page works",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 60000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "",
-              "projectName": "",
-              "results": [
-                {
-                  "workerIndex": 5,
-                  "parallelIndex": 5,
-                  "status": "passed",
-                  "duration": 8774,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-05-12T12:06:51.241Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "3f04ab6ac7ca9aff0ee0-e846e960a269b1239546",
+          "title": "Navigation",
           "file": "e2e/specs/navigation.spec.js",
           "line": 3,
-          "column": 5
+          "column": 6,
+          "specs": [
+            {
+              "title": "Home Navigation",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7357,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-19T20:02:13.034Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3f04ab6ac7ca9aff0ee0-f6c126ae2340268b2c0a",
+              "file": "e2e/specs/navigation.spec.js",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "Open Contact Page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6917,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-19T20:02:20.400Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3f04ab6ac7ca9aff0ee0-4b4891390e5aaaa4d7a9",
+              "file": "e2e/specs/navigation.spec.js",
+              "line": 15,
+              "column": 7
+            }
+          ]
         }
       ]
     },
@@ -907,15 +1010,15 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 3,
-                  "parallelIndex": 3,
+                  "workerIndex": 5,
+                  "parallelIndex": 5,
                   "status": "passed",
-                  "duration": 14429,
+                  "duration": 16534,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:53.908Z",
+                  "startTime": "2026-07-19T20:02:13.593Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -935,44 +1038,202 @@
       "file": "e2e/specs/performance.spec.js",
       "column": 0,
       "line": 0,
-      "specs": [
+      "specs": [],
+      "suites": [
         {
-          "title": "PERFORMANCE CHECK",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 60000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "",
-              "projectName": "",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 2482,
-                  "errors": [],
-                  "stdout": [
-                    {
-                      "text": "LOAD TIME: \u001b[33m2109\u001b[39m\n"
-                    }
-                  ],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-05-12T12:06:56.032Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "b8bdc72c8ed2d863c9c4-c73a571d49eab8bab0a6",
+          "title": "Performance",
           "file": "e2e/specs/performance.spec.js",
           "line": 3,
-          "column": 1
+          "column": 6,
+          "specs": [
+            {
+              "title": "Homepage Performance",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 4782,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-19T20:02:17.996Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b8bdc72c8ed2d863c9c4-cd72cd0d8ae6e2bf9cae",
+              "file": "e2e/specs/performance.spec.js",
+              "line": 5,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "e2e\\specs\\questionnaire.spec.js",
+      "file": "e2e/specs/questionnaire.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Questionnaires",
+          "file": "e2e/specs/questionnaire.spec.js",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Aquablation Questionnaire",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 11189,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-19T20:02:22.803Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f879d12049f2bd3ae28c-09b68290580845540c9a",
+              "file": "e2e/specs/questionnaire.spec.js",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "Vasectomy Questionnaire",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 11146,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-19T20:02:34.018Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f879d12049f2bd3ae28c-289a834d882d622f9e70",
+              "file": "e2e/specs/questionnaire.spec.js",
+              "line": 36,
+              "column": 7
+            },
+            {
+              "title": "Vasectomy Reversal Questionnaire",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 9002,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-19T20:02:45.177Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f879d12049f2bd3ae28c-f3f85207418b4aa119ec",
+              "file": "e2e/specs/questionnaire.spec.js",
+              "line": 72,
+              "column": 7
+            },
+            {
+              "title": "Urodynamics Questionnaire",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 9375,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-19T20:02:54.192Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f879d12049f2bd3ae28c-feee3c0180c9b2224c78",
+              "file": "e2e/specs/questionnaire.spec.js",
+              "line": 103,
+              "column": 7
+            }
+          ]
         }
       ]
     },
@@ -998,7 +1259,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4056,
+                  "duration": 4718,
                   "errors": [],
                   "stdout": [
                     {
@@ -1007,7 +1268,7 @@
                   ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:06:58.535Z",
+                  "startTime": "2026-07-19T20:02:27.339Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -1044,12 +1305,12 @@
                   "workerIndex": 5,
                   "parallelIndex": 5,
                   "status": "passed",
-                  "duration": 3828,
+                  "duration": 4812,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:07:00.041Z",
+                  "startTime": "2026-07-19T20:02:30.149Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -1086,12 +1347,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3192,
+                  "duration": 4741,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:07:02.609Z",
+                  "startTime": "2026-07-19T20:02:32.081Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -1128,12 +1389,12 @@
                   "workerIndex": 5,
                   "parallelIndex": 5,
                   "status": "passed",
-                  "duration": 7408,
+                  "duration": 8590,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-05-12T12:07:03.889Z",
+                  "startTime": "2026-07-19T20:02:34.979Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -1151,9 +1412,9 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-05-12T12:06:35.354Z",
-    "duration": 54198.437999999995,
-    "expected": 24,
+    "startTime": "2026-07-19T20:01:52.994Z",
+    "duration": 70898.67,
+    "expected": 30,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0

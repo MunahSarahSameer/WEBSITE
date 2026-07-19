@@ -1,21 +1,25 @@
 import { test, expect } from '@playwright/test';
 
-test('NAVIGATION - Contact page works', async ({ page }) => {
+test.describe('Navigation', () => {
 
-  await page.goto('/', {
-    waitUntil: 'domcontentloaded'
+  test('Home Navigation', async ({ page }) => {
+
+    await page.goto('https://teesurology.org/');
+
+    await page.getByRole('link', { name: 'Home' }).click();
+
+    await expect(page).toHaveURL('https://teesurology.org/');
+
   });
 
-  await page.waitForTimeout(3000);
+  test('Open Contact Page', async ({ page }) => {
 
-  const contactLink = page.locator('a[href*="contact"]').first();
+    await page.goto('https://teesurology.org/');
 
-  await expect(contactLink).toBeVisible();
+    await page.getByRole('link', { name: 'Contact' }).click();
 
-  await contactLink.click();
+    await expect(page).toHaveURL(/contact/);
 
-  await page.waitForLoadState('domcontentloaded');
-
-  await expect(page).toHaveURL(/contact/i);
+  });
 
 });

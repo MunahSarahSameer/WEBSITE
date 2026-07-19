@@ -1,13 +1,17 @@
-const { test, expect } = require('@playwright/test');
+import { test, expect } from '@playwright/test';
 
-test('PERFORMANCE CHECK', async ({ page }) => {
-  const start = Date.now();
+test.describe('Performance', () => {
 
-  await page.goto('/', { waitUntil: 'domcontentloaded' });
+  test('Homepage Performance', async ({ page }) => {
 
-  const loadTime = Date.now() - start;
+    const start = Date.now();
 
-  console.log('LOAD TIME:', loadTime);
+    await page.goto('https://teesurology.org/');
 
-  expect(loadTime).toBeLessThan(10000);
+    const end = Date.now();
+
+    expect(end - start).toBeLessThan(5000);
+
+  });
+
 });

@@ -1,12 +1,32 @@
 {
   "devDependencies": {
     "@axe-core/playwright": "^4.11.3",
-    "@playwright/test": "^1.59.1",
+    "@playwright/test": "^1.60.0",
     "@types/node": "^25.6.0",
     "allure-playwright": "^3.7.2"
   },
   "scripts": {},
   "dependencies": {
+    "dotenv": "^17.4.2",
     "pdfkit": "^0.18.0"
-  }
+  },
+  "name": "playwright-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "package.json.js",
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MunahSarahSameer/WEBSITE.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MunahSarahSameer/WEBSITE/issues"
+  },
+  "homepage": "https://github.com/MunahSarahSameer/WEBSITE#readme"
 }

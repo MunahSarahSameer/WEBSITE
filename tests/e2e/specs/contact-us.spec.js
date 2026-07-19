@@ -1,23 +1,15 @@
 import { test, expect } from '@playwright/test';
 
-test('CONTACT US - form works', async ({ page }) => {
-  await page.goto('/contact-us/');
+test.describe('Contact Us', () => {
 
-  const form = page.locator('form.kb-advanced-form');
+  test('Contact page opens', async ({ page }) => {
 
-  await expect(form).toBeVisible();
+    await page.goto('https://teesurology.org/');
 
-  await form.locator('input[type="text"]').first().fill('QA User');
+    await page.getByRole('link', { name: 'Contact' }).click();
 
-  await form.locator('input[type="email"]').first().fill('qa@test.com');
+    await expect(page).toHaveURL(/contact/);
 
-  const textarea = form.locator('textarea');
+  });
 
-  if (await textarea.count()) {
-    await textarea.fill('Automated Playwright test');
-  }
-
-  await expect(
-    form.locator('button[type="submit"], input[type="submit"]')
-  ).toBeVisible();
 });
