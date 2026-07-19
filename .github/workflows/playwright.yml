@@ -1,32 +1,45 @@
 name: Enterprise QA Pipeline
 
-on: [push, pull_request]
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
 
 jobs:
   qa:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout Repository
+        uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          node-version: 18
+          node-version: 20
+          cache: npm
 
-      - run: npm install
+      - name: Install Dependencies
+        run: npm ci
 
-      - run: npx playwright install --with-deps
+      - name: Install Playwright Browsers
+        run: npx playwright install --with-deps
 
-      - run: npm test
+      - name: Run Playwright Tests
+        run: npx playwright test
 
-      - run: npm run accessibility
-
-      - run: npm run visual
-
-      - run: npm run api
-
-      - uses: actions/upload-artifact@v4
+      - name: Upload Playwright Report
         if: always()
+        uses: actions/upload-artifact@v4
         with:
-          name: qa-report
+          name: playwright-report
           path: playwright-report/
+
+      - name: Upload Test Results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: test-results/
